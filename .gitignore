@@ -1,0 +1,15 @@
+# Python learning scripts
+Python/scripts/01_Load_ECG.py
+Python/scripts/02_Prepare_Dataset.py
+Python/scripts/03_Prepare_Dataset.py
+Python/scripts/04_inspect_dataset.py
+Python/scripts/05_create_dataloaders.py
+Python/scripts/06_create_model.py
+Python/TorchTest.py
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Spyder
+.spyproject/
