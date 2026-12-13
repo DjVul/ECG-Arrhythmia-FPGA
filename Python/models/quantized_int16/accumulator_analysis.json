@@ -1,0 +1,38 @@
+[
+    {
+        "layer": "conv1",
+        "observed_max_abs": 4807321245,
+        "observed_channel": 2,
+        "observed_bits": 34,
+        "theoretical_max_abs": 4888901248,
+        "theoretical_channel": 6,
+        "theoretical_bits": 34
+    },
+    {
+        "layer": "conv2",
+        "observed_max_abs": 8904135427,
+        "observed_channel": 10,
+        "observed_bits": 35,
+        "theoretical_max_abs": 43394476819,
+        "theoretical_channel": 0,
+        "theoretical_bits": 37
+    },
+    {
+        "layer": "fc1",
+        "observed_max_abs": 51765688610,
+        "observed_channel": 41,
+        "observed_bits": 37,
+        "theoretical_max_abs": 936133343967,
+        "theoretical_channel": 38,
+        "theoretical_bits": 41
+    },
+    {
+        "layer": "fc2",
+        "observed_max_abs": 2000656011,
+        "observed_channel": 3,
+        "observed_bits": 32,
+        "theoretical_max_abs": 22627250196,
+        "theoretical_channel": 4,
+        "theoretical_bits": 36
+    }
+]
